@@ -12,53 +12,55 @@
         <div class="header">
             <p>Calculator</p>
             <div class="icons">
-                <i class="fa-brands fa-github"></i>
-                <i class="fa-solid fa-moon"></i>
+                <a href="https://github.com/akashwijerathna07/javascript-calculator" target="_blank">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+                <i class="fa-solid fa-moon js-toggle-btn"></i>
             </div>
         </div>
 
         <div class="main-content-container">
             <div class="results-section">
                 <div class="result-container">
-                    <p>00</p>
+                    <p class="js-result">00</p>
                 </div>
 
-                <button class="clear-button">
-                    C
-                </button>
+                <button class="clear-button js-button">C</button>
             </div>
 
             <div class="calculator-buttons">
                 <div class="row">
-                    <button>1</button>
-                    <button>2</button>
-                    <button>3</button>
-                    <button>+</button>
+                    <button class="js-button">1</button>
+                    <button class="js-button">2</button>
+                    <button class="js-button">3</button>
+                    <button class="js-button">+</button>
                 </div>
                 
                 <div class="row">
-                    <button>4</button>
-                    <button>5</button>
-                    <button>6</button>
-                    <button>-</button>
+                    <button class="js-button">4</button>
+                    <button class="js-button">5</button>
+                    <button class="js-button">6</button>
+                    <button class="js-button">-</button>
                 </div>
 
                 <div class="row">
-                    <button>7</button>
-                    <button>8</button>
-                    <button>9</button>
-                    <button>*</button>
+                    <button class="js-button">7</button>
+                    <button class="js-button">8</button>
+                    <button class="js-button">9</button>
+                    <button class="js-button">*</button>
                 </div>
                 
                 <div class="row">
-                    <button>/</button>
-                    <button>0</button>
-                    <button>.</button>
-                    <button>=</button>
+                    <button class="js-button">/</button>
+                    <button class="js-button">0</button>
+                    <button class="js-button">.</button>
+                    <button class="js-button">=</button>
                 </div>
 
             </div>
         </div>
     </div>
+
+    <script src="script.js"></script>
 </body>
 </html>

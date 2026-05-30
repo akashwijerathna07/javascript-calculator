@@ -112,3 +112,23 @@ body{
 .row button:hover{
     background-color: #fafafa;
 }
+
+/* Toggle bg button  */
+
+body.dark-mode {
+    background-color: black;
+}
+
+body.dark-mode .row button {
+    background-color: #2b2b2b;
+    color: white;
+}
+
+body.dark-mode .result-container {
+    background-color: #2b2b2b;
+    color: white;
+}
+
+body.dark-mode .header {
+    color: white;
+}
